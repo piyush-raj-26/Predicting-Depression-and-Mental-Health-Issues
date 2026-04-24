@@ -1,0 +1,132 @@
+{
+  "target_col": "Depression",
+  "selected_by": "PSO",
+  "selected_features": [
+    "id",
+    "Age",
+    "City",
+    "Academic Pressure",
+    "CGPA",
+    "Study Satisfaction",
+    "Dietary Habits",
+    "Have you ever had suicidal thoughts ?",
+    "Work/Study Hours",
+    "Financial Stress",
+    "Family History of Mental Illness"
+  ],
+  "best_model_name": "AdaBoost",
+  "feature_info": {
+    "id": {
+      "kind": "numeric",
+      "default": 70684.0
+    },
+    "Age": {
+      "kind": "numeric",
+      "default": 25.0
+    },
+    "City": {
+      "kind": "categorical",
+      "categories": [
+        "3.0",
+        "Agra",
+        "Ahmedabad",
+        "Bangalore",
+        "Bhavna",
+        "Bhopal",
+        "Chennai",
+        "City",
+        "Delhi",
+        "Faridabad",
+        "Gaurav",
+        "Ghaziabad",
+        "Harsh",
+        "Harsha",
+        "Hyderabad",
+        "Indore",
+        "Jaipur",
+        "Kalyan",
+        "Kanpur",
+        "Khaziabad",
+        "Kibara",
+        "Kolkata",
+        "Less Delhi",
+        "Less than 5 Kalyan",
+        "Lucknow",
+        "Ludhiana",
+        "M.Com",
+        "M.Tech",
+        "ME",
+        "Meerut",
+        "Mihir",
+        "Mira",
+        "Mumbai",
+        "Nagpur",
+        "Nalini",
+        "Nalyan",
+        "Nandini",
+        "Nashik",
+        "Patna",
+        "Pune",
+        "Rajkot",
+        "Rashi",
+        "Reyansh",
+        "Saanvi",
+        "Srinagar",
+        "Surat",
+        "Thane",
+        "Vaanya",
+        "Vadodara",
+        "Varanasi",
+        "Vasai-Virar",
+        "Visakhapatnam"
+      ],
+      "default": "3.0"
+    },
+    "Academic Pressure": {
+      "kind": "numeric",
+      "default": 3.0
+    },
+    "CGPA": {
+      "kind": "numeric",
+      "default": 7.77
+    },
+    "Study Satisfaction": {
+      "kind": "numeric",
+      "default": 3.0
+    },
+    "Dietary Habits": {
+      "kind": "categorical",
+      "categories": [
+        "Healthy",
+        "Moderate",
+        "Others",
+        "Unhealthy"
+      ],
+      "default": "Healthy"
+    },
+    "Have you ever had suicidal thoughts ?": {
+      "kind": "categorical",
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    },
+    "Work/Study Hours": {
+      "kind": "numeric",
+      "default": 8.0
+    },
+    "Financial Stress": {
+      "kind": "numeric",
+      "default": 3.0
+    },
+    "Family History of Mental Illness": {
+      "kind": "categorical",
+      "categories": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    }
+  }
+}

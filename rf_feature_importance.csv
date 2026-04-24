@@ -1,0 +1,16 @@
+Feature,Importance
+num__Academic Pressure,0.14241164699358053
+cat__Have you ever had suicidal thoughts ?_No,0.12143192961544642
+cat__Have you ever had suicidal thoughts ?_Yes,0.11976210774772984
+num__Financial Stress,0.08994033145060462
+num__Age,0.08046602597730397
+num__id,0.07887170413773144
+num__CGPA,0.07565491839923667
+num__Work/Study Hours,0.06626505276849474
+num__Study Satisfaction,0.04249526802007481
+cat__Dietary Habits_Unhealthy,0.015898127746975254
+cat__Dietary Habits_Healthy,0.013496088983962328
+cat__Family History of Mental Illness_Yes,0.00761311591642628
+cat__Family History of Mental Illness_No,0.007537159962865546
+cat__Dietary Habits_Moderate,0.007437409702679156
+cat__City_Kalyan,0.005942633718535613
